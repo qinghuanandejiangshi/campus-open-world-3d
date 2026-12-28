@@ -1,0 +1,17 @@
+{
+  "id": "courtyard-lantern-lamp",
+  "name": "图书馆广场双头方灯笼路灯",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 1.44,
+    "depth": 0.38,
+    "height": 4.64
+  },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "references": [],
+  "description": "现代高校庭院双头方灯柱模型：黑漆方柱灯杆、竖排白色装饰光孔与双头悬挂暖黄方形灯笼。"
+}

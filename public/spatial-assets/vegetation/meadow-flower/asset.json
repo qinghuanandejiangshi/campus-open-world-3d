@@ -1,0 +1,12 @@
+{
+  "id": "meadow-flower",
+  "name": "百草花海野花簇（Poly Haven CC0）",
+  "category": "vegetation",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 1.14, "depth": 1.10, "height": 0.56 },
+  "origin": "bottom-center",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "Poly Haven 100% CC0 摄影测量高精花卉（flower_gazania），用于药学院东侧花海 InstancedMesh 渲染。"
+}

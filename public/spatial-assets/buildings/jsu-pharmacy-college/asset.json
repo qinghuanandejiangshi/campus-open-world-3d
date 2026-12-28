@@ -1,0 +1,17 @@
+{
+  "id": "jsu-pharmacy-college",
+  "name": "青春校园药学院 (东侧邻馆 · 三翼合院+可步入1F大厅)",
+  "category": "buildings",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 84.0,
+    "depth": 67.5,
+    "height": 24.5
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "description": "严格对照药学院官网实拍与卫星影像精建：5层浅白现代立面+暖陶土砖中庭突框+挑檐大方框「药学院」银字门廊+5级花岗岩宽台阶+可步入1F贯通大厅+玻璃连廊与4层南实验楼。"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "campus-bicycle",
+  "name": "青春校园校园共享单车",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 0.62, "depth": 1.72, "height": 1.08 },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "轻量写实校园共享单车（支持哈啰蓝/青桔青/美团黄配色变体、按 F 自由骑行、按 H 摇铃）"
+}

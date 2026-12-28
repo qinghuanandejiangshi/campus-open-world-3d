@@ -1,0 +1,17 @@
+{
+  "id": "npc-police-swat",
+  "name": "市局特警突击队员（写实战术装备）",
+  "category": "characters",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "heightMeters": 1.83,
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "animations": {
+    "idle": "../campus-student/animations/idle.glb",
+    "walk": "../campus-student/animations/walk.glb"
+  },
+  "description": "Sketchfab 写实特警战术模型（头盔/夜视仪/防弹插板衣/迷彩战术服/作战靴），经 Blender 绑定至现有 67 骨骼动作系统。"
+}

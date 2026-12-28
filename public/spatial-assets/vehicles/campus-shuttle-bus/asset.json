@@ -1,0 +1,17 @@
+{
+  "id": "campus-shuttle-bus",
+  "name": "青春校园校内电动公交巴士",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 2.38,
+    "depth": 7.8,
+    "height": 2.95
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "青春校园翠绿/湖蓝腰线电动循环小巴，含全景玻璃窗、LED 路线屏、双开折门与青A车牌。"
+}

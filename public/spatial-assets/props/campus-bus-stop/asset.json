@@ -1,0 +1,17 @@
+{
+  "id": "campus-bus-stop",
+  "name": "青春校园校车 · 图书馆站亭",
+  "category": "props",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 5.2,
+    "depth": 1.9,
+    "height": 2.85
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "深灰钢结构悬挑雨棚、透明玻璃背板、发光线路灯箱与候车长凳。"
+}

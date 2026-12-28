@@ -1,0 +1,17 @@
+{
+  "id": "wooden-bench",
+  "name": "现代校园休闲长椅",
+  "category": "props",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 1.9,
+    "depth": 0.68,
+    "height": 0.84
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "Blender 精修深炭灰钢构支架扶手 + 温润防腐柚木条坐板靠背校园长椅。"
+}

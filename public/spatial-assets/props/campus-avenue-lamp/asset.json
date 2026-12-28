@@ -1,0 +1,12 @@
+{
+  "id": "campus-avenue-lamp",
+  "name": "校园中轴大道白色纺锤分段柱灯",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 0.48, "depth": 0.48, "height": 6.5 },
+  "origin": "bottom-center",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "对照中轴世纪鼎与主大道实景照片 1:1 精建的白色锥形分段环箍发光柱灯。"
+}

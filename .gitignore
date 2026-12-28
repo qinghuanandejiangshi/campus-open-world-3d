@@ -1,0 +1,46 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.tsbuildinfo
+
+# 本地环境与密钥（严禁提交）
+.env
+.env.*
+!.env.example
+.admin-key
+.account-secret
+*.pem
+*.key
+
+# 私有后台、数据库与运行时日志（严禁提交）
+server/admin-panel.html
+server/audit-data.json
+server/accounts-data.json
+server/data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.bak
+*.bak_*
+
+# 原始高体积 3D 工程与本地缓存
+blender_sources/
+*.blend
+*.blend1
+*.blend2
+*.vrm
+*.osm
+__pycache__/
+*.pyc
+.cache/
+tmp/
+
+# 静态压缩副产物（由部署流水线生成）
+public/**/*.gz
+
+# 操作系统与 IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

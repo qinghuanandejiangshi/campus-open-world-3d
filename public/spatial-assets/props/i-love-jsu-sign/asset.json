@@ -1,0 +1,16 @@
+{
+  "id": "i-love-jsu-sign",
+  "name": "北草坪 I ♥ JSU 立体打卡雕塑",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 6.4,
+    "depth": 1.2,
+    "height": 2.05
+  },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "图书馆北侧草坪实体三维字母与红心打卡雕塑。"
+}

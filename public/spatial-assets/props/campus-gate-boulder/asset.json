@@ -1,0 +1,12 @@
+{
+  "id": "campus-gate-boulder",
+  "name": "南主校门中轴花岗岩校名景石（博学求是）",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 7.7, "depth": 2.6, "height": 2.75 },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "对照主校门实景照片精建的天然粗面黄褐花岗岩巨石，正面镌刻深青铜楷书「博学求是」。"
+}

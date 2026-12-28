@@ -1,0 +1,12 @@
+{
+  "id": "campus-medical-college",
+  "name": "中轴东侧医学院主楼（白挑檐格栅天窗+弧形白翼+红褐陶土立面）",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 121.4, "depth": 37.6, "height": 21.4 },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "严格对照医学院 2880×2160 实拍照片与航拍图 1:1 精建：121m 贯通白色大挑檐屋面与双镂空百叶格栅采光井、通高白色圆柱、西侧三层弧形白板翼楼、中庭退进玻璃幕墙与金色「医学院」立体字、中右四层白色框架大窗与东侧暖陶土立面及四层退台柱廊。"
+}

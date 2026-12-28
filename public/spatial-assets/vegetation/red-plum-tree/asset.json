@@ -1,0 +1,16 @@
+{
+  "id": "red-plum-tree",
+  "name": "盛开红梅树 (梅园/东南坡)",
+  "category": "vegetation",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 5.4,
+    "depth": 5.4,
+    "height": 5.2
+  },
+  "origin": "bottom-center",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "对照官网东南实景图还原：树干下部涂白、满树盛开粉红梅花。"
+}

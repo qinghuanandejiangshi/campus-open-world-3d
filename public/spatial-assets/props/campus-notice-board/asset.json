@@ -1,0 +1,17 @@
+{
+  "id": "campus-notice-board",
+  "name": "校园玻璃宣传橱窗",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 3.8,
+    "depth": 0.68,
+    "height": 2.35
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "深灰钢构防雨顶棚、透明玻璃橱窗与双面彩色校园活动海报展示版。"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "jsu-sanshan",
+  "name": "青春校园三山楼 (东5西8双井中空+前后中通+南门顶篷三山楼+无障碍通道)",
+  "category": "buildings",
+  "version": "3.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 93, "depth": 39.6, "height": 33.6 },
+  "origin": "fixed-world",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "description": "Blender 5.3.1 实景精建 v3（整平贴地无高台基、南北齐平、西翼40m东5西8双井中空+逐层水平连通不折直梯、大厅两层挑空+正中圆形围栏六十四卦太极圆图、南门顶篷金色「三山楼」立体大字、4级大台阶+最左侧双扶手无障碍通道）。"
+}

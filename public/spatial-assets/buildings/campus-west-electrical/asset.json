@@ -1,0 +1,12 @@
+{
+  "id": "campus-west-electrical",
+  "name": "中轴西侧电气信息工程学院主楼（白框深蓝幕墙+红砖首层柱廊+多翼教学组团）",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 116.74, "depth": 53.74, "height": 25.25 },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "严格对照航拍图与校园实拍特征 1:1 精建：117m×54m 五层多翼组团建筑（含东北实验翼、南主教学翼、西连廊翼），暖红褐砖首层退进柱廊、2F-5F 纯白立体外框架+内凹深蓝玻璃幕墙与银灰竖梃、朝南正对计算机学院的主入口挑檐、金色「电气信息工程学院」立体字与独立红底立牌。"
+}

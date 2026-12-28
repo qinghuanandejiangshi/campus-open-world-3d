@@ -1,0 +1,17 @@
+{
+  "id": "campus-suv",
+  "name": "现代深海蓝校园 SUV",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 1.94,
+    "depth": 4.8,
+    "height": 1.68
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "Blender 建模现代深海蓝 SUV，含车顶行李架、贯穿尾灯、全景玻璃窗与青A车牌。"
+}

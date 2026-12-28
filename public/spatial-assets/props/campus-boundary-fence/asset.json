@@ -1,0 +1,16 @@
+{
+  "id": "campus-boundary-fence",
+  "name": "校园景观边界铁艺围栏 (6m标准段)",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 6.0,
+    "depth": 0.6,
+    "height": 2.32
+  },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "花岗岩矮基座与端柱配深灰铁艺尖顶栏杆，用于清晰围合图书馆独立地图边界。"
+}

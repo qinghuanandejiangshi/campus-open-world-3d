@@ -1,0 +1,16 @@
+{
+  "id": "campus-century-ding",
+  "name": "校园中轴青铜世纪鼎（含八角花岗岩基座与斜置铭文碑）",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 3.44,
+    "depth": 3.56,
+    "height": 3.85
+  },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "严格对照实景照片 1:1 精建：圆形三足双立耳西周式青铜宝鼎（高浮雕兽面纹带+扉棱+三柱足兽面足饰+暗绿青铜包浆 PBR 法线）、八角阶梯花岗岩基座与前置斜置青铜铭文碑。"
+}

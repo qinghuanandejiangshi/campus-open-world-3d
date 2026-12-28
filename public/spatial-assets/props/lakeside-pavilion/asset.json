@@ -1,0 +1,17 @@
+{
+  "id": "lakeside-pavilion",
+  "name": "湖畔新中式六角观景亭",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 7.2,
+    "depth": 11.2,
+    "height": 5.75
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "description": "带亲水防腐木栈桥（桥面标高齐平木栈道 Z=0.33m）、双层翘角黛瓦六角亭与暖光中式吊灯。"
+}

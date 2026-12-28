@@ -1,0 +1,17 @@
+{
+  "id": "campus-trash-bin",
+  "name": "现代双分类垃圾桶",
+  "category": "props",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 0.86,
+    "depth": 0.42,
+    "height": 0.96
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "不锈钢框架 + 防腐木纹侧板 + 蓝/灰双分类投口标识。"
+}

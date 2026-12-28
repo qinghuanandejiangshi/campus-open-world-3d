@@ -1,0 +1,17 @@
+{
+  "id": "npc-professor",
+  "name": "温润大学老师/馆员 (炭灰西装+金丝眼镜)",
+  "category": "characters",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "heightMeters": 1.75,
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "animations": {
+    "idle": "../campus-student/animations/idle.glb",
+    "walk": "../campus-student/animations/walk.glb"
+  },
+  "description": "免费本地 Blender 制作的大学老师/图书馆馆员 NPC：微花白短发、金丝细框眼镜、深炭灰西装外套、浅蓝衬衫与胸前挂牌。"
+}

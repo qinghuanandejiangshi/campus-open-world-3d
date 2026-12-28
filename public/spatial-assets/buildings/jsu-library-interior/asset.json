@@ -1,0 +1,17 @@
+{
+  "id": "jsu-library-interior",
+  "name": "青春校园图书馆室内精装 (1F挑空中庭+2F阅览环廊)",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 77.8,
+    "depth": 37.0,
+    "height": 22.8
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z (正南主入口门禁)",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "description": "独立可进入室内精装模块（与 jsu-library 同源坐标叠合）：1F 挑高共享大厅、6 通道敞开式门禁闸机、弧形橡木大理石总服务台、4 台自助借还终端、2 组休闲圆岛沙发、U 形室内双跑主楼梯、20m×18m 中庭挑空井与 2F 玻璃护栏环廊、30 组双面彩色书脊书架、18 组 6 人自习长桌（54 盏发光台灯、108 把座椅）及内置 LED 照明灯带。"
+}

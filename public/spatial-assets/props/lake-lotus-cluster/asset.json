@@ -1,0 +1,17 @@
+{
+  "id": "lake-lotus-cluster",
+  "name": "湖面荷叶莲花与芦苇群落",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 5.4,
+    "depth": 5.4,
+    "height": 0.92
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "轻量化多层翠绿荷叶、粉白荷花与水岸芦苇生态群落。"
+}

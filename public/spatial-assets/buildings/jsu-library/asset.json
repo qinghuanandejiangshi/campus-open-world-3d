@@ -1,0 +1,18 @@
+{
+  "id": "jsu-library",
+  "name": "青春校园图书馆 (本部新馆)",
+  "category": "buildings",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 122.0,
+    "depth": 73.0,
+    "height": 27.9
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z (正南主入口)",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "references": [],
+  "description": "现代高校玻璃幕墙与石材立面图书馆建筑模型建模：浅灰白巨型花岗岩门框、左翼深灰框玻璃幕墙与顶层白柱退台、中段镂空钢格栅大峡谷门厅与八角玻璃观光竖井及10级花岗岩大台阶、右翼三色错缝灰麻花岗岩悬挑实墙与周谷城题金字书法‘圖書館’、西侧深炭灰塔楼与东侧百叶竖窗立面。"
+}

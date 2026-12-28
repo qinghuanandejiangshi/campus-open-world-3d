@@ -1,0 +1,12 @@
+{
+  "id": "campus-main-gatehouse-east",
+  "name": "南主校门东门楼（红褐砖塔楼+圆形天窗挑檐玻璃门卫室）",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 10.6, "depth": 8.8, "height": 8.4 },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "对照学府路1号门实景航拍与近景照片 1:1 精建：与西门楼完全轴对称的东侧主门楼建筑。"
+}

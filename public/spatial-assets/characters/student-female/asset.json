@@ -1,0 +1,8 @@
+{
+  "id": "student-female",
+  "name": "猫耳双马尾女主 (东亚二次元)",
+  "category": "character",
+  "modelUrl": "/spatial-assets/characters/student-female/model.glb",
+  "dimensions": { "width": 0.55, "depth": 0.42, "height": 1.65 },
+  "description": "Pixiv VRoid CC0 东亚审美双马尾猫耳女大学生主角，保留猫耳头饰，绑定现有 67 骨骼动作系统。"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "campus-open-world-3d",
+  "version": "1.0.0",
+  "description": "校园风云 — 基于 Three.js + Rapier3D 的 WebGL 3D 青春校园开放世界与多人联机沙盒",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "server": "node server/multiplayer-server.mjs",
+    "check": "tsc --noEmit && node --check server/multiplayer-server.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "three": "^0.172.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.172.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "campus-mechanical-college",
+  "name": "青春校园机械工程学院 (弧形石材门厅+二层平台大台阶+回字形实验院)",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 89.0,
+    "depth": 75.0,
+    "height": 24.5
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "description": "严格对照实拍与官方GIS精建：标志性弧形灰石门厅配金色「机械工程学院」字样与双条形窗、三根粗壮圆柱、可步入二层大厅、18级室外礼仪宽大台阶、双层挡土墙花坛与5层+4层白框方格窗合院教学实验楼。"
+}

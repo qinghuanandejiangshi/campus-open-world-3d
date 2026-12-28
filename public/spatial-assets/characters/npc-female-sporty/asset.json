@@ -1,0 +1,17 @@
+{
+  "id": "npc-female-sporty",
+  "name": "活力马尾女大 (薄荷卫衣+牛仔裤)",
+  "category": "characters",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "heightMeters": 1.67,
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "animations": {
+    "idle": "../campus-student/animations/idle.glb",
+    "walk": "../campus-student/animations/walk.glb"
+  },
+  "description": "免费本地 Blender 制作的活力马尾女大学生 NPC：高马尾、薄荷绿卫衣、浅蓝直筒牛仔裤与珊瑚粉双肩包。"
+}

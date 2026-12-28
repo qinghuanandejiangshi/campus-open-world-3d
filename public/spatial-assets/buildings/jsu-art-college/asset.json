@@ -1,0 +1,17 @@
+{
+  "id": "jsu-art-college",
+  "name": "青春校园艺术学院 (西侧邻馆)",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 56.0,
+    "depth": 48.0,
+    "height": 20.9
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "依据真实 OSM 方位构建的西侧邻馆天际线：4 层 U 形红陶砖、浅石材檐口、落地画室玻璃与屋顶采光天窗。"
+}

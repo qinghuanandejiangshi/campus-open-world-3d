@@ -1,0 +1,17 @@
+{
+  "id": "lakeside-boardwalk",
+  "name": "南侧湖岸块石驳岸与亲水木栈道",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 10.0,
+    "depth": 3.2,
+    "height": 1.3
+  },
+  "origin": "bottom-center",
+  "collider": "trimesh",
+  "blenderReady": true,
+  "references": [],
+  "description": "对照官网正南及东南实景图还原：块石驳岸挡墙与临水防腐木栈道平台。"
+}

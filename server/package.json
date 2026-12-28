@@ -1,0 +1,14 @@
+{
+  "name": "campus-open-world-multiplayer",
+  "version": "1.0.0",
+  "description": "Lightweight stateless in-memory WebSocket relay for Campus Open World 3D",
+  "license": "MIT",
+  "type": "module",
+  "main": "multiplayer-server.mjs",
+  "scripts": {
+    "start": "node multiplayer-server.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

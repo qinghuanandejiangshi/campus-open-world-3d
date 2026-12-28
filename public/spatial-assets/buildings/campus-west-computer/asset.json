@@ -1,0 +1,12 @@
+{
+  "id": "campus-west-computer",
+  "name": "中轴西侧计算机科学与通信工程学院主楼（白框深蓝幕墙+红砖首层柱廊+内庭回字院）",
+  "category": "buildings",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 108.24, "depth": 50.74, "height": 26.05 },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "严格对照航拍图与校园实拍特征 1:1 精建：108m×51m 五层回字形教学科研合院，暖红褐砖首层退进柱廊与窗墩、2F-5F 纯白立体混凝土外框+深蓝灰内凹玻璃幕墙与银色竖梃、朝北正对电气学院的挑檐玻璃门厅、金色「计算机与通信学院」立体字与独立红底立牌。"
+}

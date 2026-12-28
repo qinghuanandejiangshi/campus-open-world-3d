@@ -1,0 +1,23 @@
+{
+  "id": "campus-student",
+  "name": "现代大学生角色 (Casual Student)",
+  "category": "characters",
+  "version": "1.0.0",
+  "license": "MIT (Ready Player Me / Three.js)",
+  "model": "model.glb",
+  "heightMeters": 1.76,
+  "facingAxis": "+Z",
+  "origin": "bottom-center",
+  "capsule": {
+    "radius": 0.32,
+    "halfHeight": 0.56
+  },
+  "animations": {
+    "idle": "animations/idle.glb",
+    "walk": "animations/walk.glb",
+    "jog": "animations/jog.glb",
+    "run": "animations/run.glb",
+    "jump": "animations/jump.glb",
+    "walkBack": "animations/walk_back.glb"
+  }
+}

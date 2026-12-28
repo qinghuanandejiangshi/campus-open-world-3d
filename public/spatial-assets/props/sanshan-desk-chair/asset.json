@@ -1,0 +1,12 @@
+{
+  "id": "sanshan-desk-chair",
+  "name": "中国高校教室课桌椅（Sketchfab）",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 1.0, "depth": 1.08, "height": 1.02 },
+  "origin": "bottom-center",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "Sketchfab 真实中国教室课桌椅（InstancedMesh 24 套批量渲染于三山楼 101 教室）。"
+}

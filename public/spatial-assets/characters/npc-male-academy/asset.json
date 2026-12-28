@@ -1,0 +1,8 @@
+{
+  "id": "npc-male-academy",
+  "name": "学院衬衫男生 NPC (东亚二次元)",
+  "category": "character",
+  "modelUrl": "/spatial-assets/characters/npc-male-academy/model.glb",
+  "dimensions": { "width": 0.58, "depth": 0.42, "height": 1.77 },
+  "description": "Pixiv VRoid CC0 东亚审美暖棕发学院衬衫领带男大学生 NPC，绑定现有 67 骨骼动作系统。"
+}

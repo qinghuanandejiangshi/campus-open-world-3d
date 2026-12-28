@@ -1,0 +1,17 @@
+{
+  "id": "campus-flagpole-plaza",
+  "name": "广场礼仪国旗台与三杆旗杆",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 5.2,
+    "depth": 2.4,
+    "height": 15.7
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "三阶花岗岩礼仪底座、不锈钢护栏与三杆锥形不锈钢国旗/校旗杆组。"
+}

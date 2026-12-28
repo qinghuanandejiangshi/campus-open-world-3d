@@ -1,0 +1,16 @@
+{
+  "id": "white-trunk-tree",
+  "name": "树干涂白校园香樟乔木",
+  "category": "vegetation",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 7.2,
+    "depth": 7.2,
+    "height": 8.8
+  },
+  "origin": "bottom-center",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "对照官网校园实景还原：底部 1.2m 防虫涂白树干与常绿乔木树冠。"
+}

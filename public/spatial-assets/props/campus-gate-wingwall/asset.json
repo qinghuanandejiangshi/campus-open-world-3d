@@ -1,0 +1,12 @@
+{
+  "id": "campus-gate-wingwall",
+  "name": "南主校门弧形石材砖柱景墙标准段",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": { "width": 9.2, "depth": 1.6, "height": 4.45 },
+  "origin": "bottom-center",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "对照学府路主校门实景航拍精建的红褐砖柱与浅米黄花岗岩雕石饰面外展翼墙标准单元（含前置低花池）。"
+}

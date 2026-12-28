@@ -1,0 +1,17 @@
+{
+  "id": "granite-planter",
+  "name": "现代景观花岗岩花箱",
+  "category": "props",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 1.4,
+    "depth": 1.4,
+    "height": 1.05
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "Blender 精修多层倒角压顶花岗岩花箱 + 饱满修剪绿篱球与红白花卉。"
+}

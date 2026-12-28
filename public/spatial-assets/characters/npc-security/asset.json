@@ -1,0 +1,17 @@
+{
+  "id": "npc-security",
+  "name": "青春校园保卫处巡逻干事（写实藏蓝制服）",
+  "category": "characters",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "heightMeters": 1.80,
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "animations": {
+    "idle": "../campus-student/animations/idle.glb",
+    "walk": "../campus-student/animations/walk.glb"
+  },
+  "description": "Sketchfab 写实执勤警卫模型（藏蓝制服/领带/胸徽/勤务腰带/墨镜），经 Blender 绑定至现有 67 骨骼动作系统。"
+}

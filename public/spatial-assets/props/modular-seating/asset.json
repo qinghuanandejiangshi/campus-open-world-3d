@@ -1,0 +1,17 @@
+{
+  "id": "modular-seating",
+  "name": "现代石木组合广场座椅",
+  "category": "props",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 2.6,
+    "depth": 1.1,
+    "height": 0.82
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "Blender 精修现代倒角花岗岩悬挑底座 + 防腐柚木条坐板与局部靠背组合座椅。"
+}

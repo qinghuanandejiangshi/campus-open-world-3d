@@ -1,0 +1,9 @@
+{
+  "name": "校园风云 · 3D 青春开放世界",
+  "short_name": "校园风云",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1320",
+  "theme_color": "#0b1320"
+}

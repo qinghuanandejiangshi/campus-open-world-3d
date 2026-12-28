@@ -1,0 +1,16 @@
+{
+  "id": "weeping-willow",
+  "name": "湖岸垂柳",
+  "category": "vegetation",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 6.6,
+    "depth": 6.6,
+    "height": 7.4
+  },
+  "origin": "bottom-center",
+  "collider": "none",
+  "blenderReady": true,
+  "description": "对照官网南侧湖岸实景图还原：柔长下垂柳丝树冠。"
+}

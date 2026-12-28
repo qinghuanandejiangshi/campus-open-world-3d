@@ -1,0 +1,17 @@
+{
+  "id": "campus-wayfinding-sign",
+  "name": "青春校园现代校园导视牌",
+  "category": "props",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 1.16,
+    "depth": 0.36,
+    "height": 2.54
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "深灰钢构 + 青春校园翠绿顶部饰条 + 双面发光校园平面导览图。"
+}

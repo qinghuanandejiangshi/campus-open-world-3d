@@ -1,0 +1,17 @@
+{
+  "id": "campus-sedan",
+  "name": "现代珍珠白四门轿车",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 1.86,
+    "depth": 4.65,
+    "height": 1.46
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "Blender 建模现代珍珠白三厢轿车，含倾斜玻璃座舱、LED 灯组、轮毂与青A车牌。"
+}

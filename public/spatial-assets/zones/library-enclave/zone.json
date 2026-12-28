@@ -1,0 +1,2655 @@
+{
+  "id": "library-enclave",
+  "name": "青春校园校园开放世界 · 实景对齐版",
+  "bounds": {
+    "minX": -310,
+    "maxX": 640,
+    "minZ": -205,
+    "maxZ": 445
+  },
+  "lake": {
+    "minX": 48,
+    "maxX": 140,
+    "minZ": -120,
+    "maxZ": 112,
+    "waterY": -4.45
+  },
+  "teleports": [
+    {
+      "id": "south_plaza",
+      "label": "图书馆正门大广场",
+      "desc": "立于开阔通透的图书馆正门花岗岩上广场，南接弧形前道与双侧下坡车道，视野零遮挡",
+      "pos": [
+        2.0,
+        0.05,
+        41.5
+      ],
+      "yaw": 0.0,
+      "pitch": 0.09
+    },
+    {
+      "id": "century_ding",
+      "label": "百年世纪鼎环岛",
+      "desc": "中轴礼仪大道梯形中心环岛：近观青铜世纪鼎，北望东西双湖谷地与高台图书馆实景长坡",
+      "pos": [
+        26.6,
+        -7.05,
+        309.5
+      ],
+      "yaw": 0,
+      "pitch": 0.1
+    },
+    {
+      "id": "main_gate",
+      "label": "南主校门 · 学府路",
+      "desc": "实景还原学府路 1 号门主校门：红褐砖塔楼、弧形景墙、黄色禁停网格与「博学求是」巨石花坛，北望完整中轴坡度",
+      "pos": [
+        27.3,
+        -6.92,
+        426
+      ],
+      "yaw": 0,
+      "pitch": 0.08
+    },
+    {
+      "id": "yudai_bus",
+      "label": "泓江西路·校巴站",
+      "desc": "真实双侧图书馆校巴站，两辆循环 1 路公交严格沿泓江西路↔钟灵路运行",
+      "pos": [
+        -14,
+        -4.25,
+        112.5
+      ],
+      "yaw": -0.18,
+      "pitch": 0.14
+    },
+    {
+      "id": "lakeside_se",
+      "label": "东南湖岸步道",
+      "desc": "沿真实东/东南湖西侧滨湖步道眺望荷花、六角观景亭与红梅坡",
+      "pos": [
+        43.5,
+        -2.55,
+        86.0
+      ],
+      "yaw": -1.35,
+      "pitch": 0.06
+    },
+    {
+      "id": "east_bridge",
+      "label": "东湖红栏杆桥·药学院",
+      "desc": "实景还原图书馆东侧红褐栏杆平桥：西望浅灰棋盘花岗岩图书馆东立面与跌水红梅坡，东通药学院",
+      "pos": [
+        98.17,
+        -3.45,
+        -9.2
+      ],
+      "yaw": 1.55,
+      "pitch": 0.08
+    },
+    {
+      "id": "stepping_bridge",
+      "label": "荷花池汀步石板桥",
+      "desc": "实景还原馆后东北荷花池无栏杆紧贴水面花岗岩汀步石板桥与亲水木亭，西连学子林山道",
+      "pos": [
+        58.5,
+        -4.28,
+        -113.5
+      ],
+      "yaw": 2.15,
+      "pitch": 0.06
+    },
+    {
+      "id": "xuezilin_summit",
+      "label": "学子林山顶·后山观景",
+      "desc": "登临图书馆北后方 +15.4m「学子林」林荫山顶圆形石材小广场，俯瞰图书馆圆顶天窗、东湖诸桥与中轴全景",
+      "pos": [
+        -56,
+        15.45,
+        -102
+      ],
+      "yaw": -2.61,
+      "pitch": -0.14
+    },
+    {
+      "id": "canyon_podium",
+      "label": "大台阶内院门厅",
+      "desc": "拾级登上 2 米花岗岩平台，仰望镂空钢格栅顶棚与主入口玻璃幕墙",
+      "pos": [
+        1.5,
+        2.02,
+        22
+      ],
+      "yaw": 0,
+      "pitch": 0.2
+    },
+    {
+      "id": "library_lobby",
+      "label": "图书馆大厅",
+      "desc": "直达图书馆一楼挑空中庭、刷卡门禁、弧形无障碍坡道与双观光电梯",
+      "pos": [
+        0.5,
+        2.06,
+        -4.5
+      ],
+      "yaw": 0,
+      "pitch": 0.04
+    },
+    {
+      "id": "north_meiyuan",
+      "label": "馆后学子林·梅园路",
+      "desc": "图书馆北侧消防车行道与「学子林」刻字景石登山口，北通梅园红梅丘陵",
+      "pos": [
+        -20,
+        1.2,
+        -51
+      ],
+      "yaw": 0.15,
+      "pitch": 0.12
+    },
+    {
+      "id": "art_college",
+      "label": "艺术学院广场",
+      "desc": "沿林荫大道直达青春校园艺术学院前广场，广场备有共享单车与汽车",
+      "pos": [
+        -126,
+        2.41,
+        38.5
+      ],
+      "yaw": 1.5707963267948966,
+      "pitch": 0.06
+    },
+    {
+      "id": "pharmacy_college",
+      "label": "药学院广场",
+      "desc": "1:1 实景重塑红砖双翼药学院：左 5 层右 3 层暖陶土红砖主楼、方框玻璃楼梯塔楼与正中央挑檐「药学院」银字大门",
+      "pos": [
+        129.0,
+        -3.92,
+        30.8
+      ],
+      "yaw": -1.35,
+      "pitch": 0.08
+    },
+    {
+      "id": "mechanical_college",
+      "label": "机械学院·机械广场",
+      "desc": "实景精建机械工程学院与圆形机械广场：精密齿轮中庭雕塑、18 级室外礼仪大台阶、二层观礼平台与标志性弧形「机械工程学院」门厅",
+      "pos": [
+        322,
+        -2.5,
+        166.5
+      ],
+      "yaw": 0.24,
+      "pitch": 0.11
+    },
+    {
+      "id": "sanshan_building",
+      "label": "三山楼正门广场",
+      "desc": "直达实景精建「三山楼」（南北齐平立面+南门顶篷「三山楼」大字+台阶与最左侧无障碍通道+东5西8双井与西侧6-8层平层+1-5楼不折直梯）",
+      "pos": [
+        480,
+        0,
+        247
+      ],
+      "yaw": 0.2033,
+      "pitch": 0.1
+    },
+    {
+      "id": "sanchakou_bus",
+      "label": "三岔口校巴站",
+      "desc": "位于学苑路与钟灵路交汇的真实「三岔口校巴站」，北临汽车研究院",
+      "pos": [
+        376,
+        0,
+        -98
+      ],
+      "yaw": 0.35,
+      "pitch": 0.06
+    },
+    {
+      "id": "medical_college",
+      "label": "医学院·玉带路",
+      "desc": "实景精建医学院主楼：121m贯通白挑檐、暖陶土砖墙、暗炭青玻璃与可步入 1F 中庭大厅",
+      "pos": [
+        146,
+        -6.75,
+        254
+      ],
+      "yaw": 0.19,
+      "pitch": 0.1
+    },
+    {
+      "id": "electrical_college",
+      "label": "电气学院",
+      "desc": "实景精建电气信息工程学院：10级花岗岩宽台阶、左侧无障碍坡道、竖排金色院名与可步入 1F 门厅",
+      "pos": [
+        -110.5,
+        -3.15,
+        196
+      ],
+      "yaw": 0.03,
+      "pitch": 0.12
+    },
+    {
+      "id": "computer_college",
+      "label": "计算机学院",
+      "desc": "实景精建计算机科学与通信工程学院：3级宽台阶、浅米陶砖柱廊、银框玻璃大厅（可直入室内）与暗红学院立牌",
+      "pos": [
+        -107.5,
+        -3.15,
+        196
+      ],
+      "yaw": 3.14,
+      "pitch": 0.11
+    },
+    {
+      "id": "iloveujs_ring",
+      "label": "校园打卡环岛",
+      "desc": "东湖北桥东北真实圆形环岛网红打卡雕塑",
+      "pos": [
+        128,
+        0,
+        -138.5
+      ],
+      "yaw": -0.78,
+      "pitch": 0.08
+    },
+    {
+      "id": "zone_c",
+      "label": "C区生活区",
+      "desc": "青春校园东区 C 区教学生活楼群",
+      "pos": [
+        312,
+        0,
+        -124
+      ],
+      "yaw": 0,
+      "pitch": 0.08
+    },
+    {
+      "id": "energy_auto",
+      "label": "能源与动力/汽车学院",
+      "desc": "青春校园能源与动力工程学院、汽车与交通工程学院片区",
+      "pos": [
+        498,
+        0,
+        -86
+      ],
+      "yaw": 0,
+      "pitch": 0.08
+    }
+  ],
+  "placements": [
+    {
+      "assetId": "jsu-library",
+      "pos": [
+        0,
+        0,
+        -6
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "jsu-library-interior",
+      "pos": [
+        0,
+        0,
+        -6
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "jsu-art-college",
+      "pos": [
+        -165.7,
+        0,
+        38.77
+      ],
+      "rotY": 0.0244,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-mechanical-college",
+      "pos": [
+        298,
+        0,
+        102
+      ],
+      "rotY": 0.205,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-bus-stop",
+      "pos": [
+        -14.4,
+        0,
+        114.2
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-bus-stop",
+      "pos": [
+        -16.63,
+        0,
+        127.92
+      ],
+      "rotY": 3.14159,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -16,
+        0,
+        -48.5
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        16,
+        0,
+        -48.5
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -86,
+        0,
+        34.2
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -102,
+        0,
+        34.2
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -118,
+        0,
+        34.2
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -134,
+        0,
+        31
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -134,
+        0,
+        46
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        120,
+        0,
+        -14
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        117.5,
+        0,
+        1.5
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "wooden-bench",
+      "pos": [
+        -10.5,
+        0,
+        -66.5
+      ],
+      "rotY": 3.14159,
+      "scale": 1.05
+    },
+    {
+      "assetId": "wooden-bench",
+      "pos": [
+        10.5,
+        0,
+        -66.5
+      ],
+      "rotY": 3.14159,
+      "scale": 1.05
+    },
+    {
+      "assetId": "wooden-bench",
+      "pos": [
+        -122,
+        0,
+        47.5
+      ],
+      "rotY": 3.14159,
+      "scale": 1.05
+    },
+    {
+      "assetId": "wooden-bench",
+      "pos": [
+        121,
+        0,
+        -1.5
+      ],
+      "rotY": -1.5708,
+      "scale": 1.05
+    },
+    {
+      "assetId": "trimmed-hedge",
+      "pos": [
+        -124,
+        0,
+        31.2
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "trimmed-hedge",
+      "pos": [
+        -124,
+        0,
+        45.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-bike-rack",
+      "pos": [
+        -28,
+        0,
+        -47.2
+      ],
+      "rotY": 3.14159,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-bike-rack",
+      "pos": [
+        28,
+        0,
+        -47.2
+      ],
+      "rotY": 3.14159,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-bike-rack",
+      "pos": [
+        -136,
+        0,
+        46.5
+      ],
+      "rotY": 3.14159,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-bike-rack",
+      "pos": [
+        117.5,
+        0,
+        -9
+      ],
+      "rotY": 0.2,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-trash-bin",
+      "pos": [
+        -17.5,
+        0,
+        31.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-trash-bin",
+      "pos": [
+        18.5,
+        0,
+        31.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-trash-bin",
+      "pos": [
+        -10,
+        0,
+        113.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-trash-bin",
+      "pos": [
+        10,
+        0,
+        -61.5
+      ],
+      "rotY": 3.14159,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-trash-bin",
+      "pos": [
+        123.5,
+        0,
+        -2.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-notice-board",
+      "pos": [
+        -118,
+        0,
+        30.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-wayfinding-sign",
+      "pos": [
+        -9.5,
+        0,
+        113.8
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-wayfinding-sign",
+      "pos": [
+        -12.5,
+        0,
+        -62
+      ],
+      "rotY": 3.14159,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-wayfinding-sign",
+      "pos": [
+        -80,
+        0,
+        33.5
+      ],
+      "rotY": 1.2,
+      "scale": 1
+    },
+    {
+      "assetId": "campus-wayfinding-sign",
+      "pos": [
+        118,
+        0,
+        -12.8
+      ],
+      "rotY": -1.2,
+      "scale": 1
+    },
+    {
+      "assetId": "lakeside-pavilion",
+      "pos": [
+        132.0,
+        0,
+        52.0
+      ],
+      "rotY": -2.35,
+      "scale": 1
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        96,
+        -4.65,
+        60
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        108,
+        -4.65,
+        54
+      ],
+      "rotY": 0.9,
+      "scale": 1.12
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        118,
+        -4.65,
+        48
+      ],
+      "rotY": 1.8,
+      "scale": 1.24
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        100,
+        -4.65,
+        72
+      ],
+      "rotY": 2.7,
+      "scale": 1
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        92,
+        -4.65,
+        80
+      ],
+      "rotY": 3.6,
+      "scale": 1.12
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        112,
+        -4.65,
+        68
+      ],
+      "rotY": 4.5,
+      "scale": 1.24
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        82,
+        -4.65,
+        88
+      ],
+      "rotY": 5.4,
+      "scale": 1
+    },
+    {
+      "assetId": "lake-lotus-cluster",
+      "pos": [
+        96,
+        -4.65,
+        -24
+      ],
+      "rotY": 0.01681,
+      "scale": 1.12
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        90,
+        0,
+        32
+      ],
+      "rotY": 4.4,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        83,
+        0,
+        -28
+      ],
+      "rotY": 5.5,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        78,
+        0,
+        -44
+      ],
+      "rotY": 6.6,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        68,
+        0,
+        -66
+      ],
+      "rotY": 7.7,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        54,
+        0,
+        -76
+      ],
+      "rotY": 8.8,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        117.8,
+        0,
+        14
+      ],
+      "rotY": 9.9,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        121.5,
+        0,
+        33.0
+      ],
+      "rotY": 11,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        -28,
+        0,
+        134
+      ],
+      "rotY": 14.3,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        66,
+        0,
+        134
+      ],
+      "rotY": 15.4,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        112,
+        0,
+        132
+      ],
+      "rotY": 16.5,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        82,
+        0,
+        10
+      ],
+      "rotY": 17.6,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        82,
+        0,
+        -14
+      ],
+      "rotY": 18.7,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        79.8,
+        0,
+        26
+      ],
+      "rotY": 19.8,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        122,
+        0,
+        -18
+      ],
+      "rotY": 20.9,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        128,
+        0,
+        44
+      ],
+      "rotY": 22,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        144,
+        0,
+        76
+      ],
+      "rotY": 23.1,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        48,
+        0,
+        136
+      ],
+      "rotY": 25.3,
+      "scale": 1.08
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        11.5,
+        0,
+        142
+      ],
+      "rotY": 26.4,
+      "scale": 0.98
+    },
+    {
+      "assetId": "weeping-willow",
+      "pos": [
+        -34,
+        0,
+        146
+      ],
+      "rotY": 27.5,
+      "scale": 1.08
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -12,
+        0,
+        67.4
+      ],
+      "rotY": 0.56681,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -4,
+        0,
+        68
+      ],
+      "rotY": 1.93681,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -10,
+        0,
+        76
+      ],
+      "rotY": 4.67681,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -10,
+        0,
+        94
+      ],
+      "rotY": 1.13363,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -34.62,
+        0,
+        67.33
+      ],
+      "rotY": 3.87363,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -44,
+        0,
+        72
+      ],
+      "rotY": 5.24363,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -40.34,
+        0,
+        92.69
+      ],
+      "rotY": 0.33044,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -52,
+        0,
+        96
+      ],
+      "rotY": 1.70044,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -36,
+        0,
+        102
+      ],
+      "rotY": 3.07044,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -22,
+        0,
+        68
+      ],
+      "rotY": 2.26726,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -60,
+        0,
+        78
+      ],
+      "rotY": 0.09407,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -77.82,
+        0,
+        91.82
+      ],
+      "rotY": 1.46407,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -24,
+        0,
+        -72
+      ],
+      "rotY": 2.83407,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -12,
+        0,
+        -76
+      ],
+      "rotY": 4.20407,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        14,
+        0,
+        -74
+      ],
+      "rotY": 5.57407,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        26,
+        0,
+        -72
+      ],
+      "rotY": 0.66089,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -38,
+        0,
+        -68
+      ],
+      "rotY": 2.03089,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        42,
+        0,
+        -68
+      ],
+      "rotY": 3.40089,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -28,
+        0,
+        -86
+      ],
+      "rotY": 4.77089,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        18,
+        0,
+        -86
+      ],
+      "rotY": 6.14089,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -6,
+        0,
+        -84
+      ],
+      "rotY": 1.2277,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        6,
+        0,
+        -86
+      ],
+      "rotY": 2.5977,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -52,
+        0,
+        -78
+      ],
+      "rotY": 3.9677,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        40,
+        0,
+        -82
+      ],
+      "rotY": 5.3377,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -108,
+        0,
+        24
+      ],
+      "rotY": 0.42452,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -108,
+        0,
+        52
+      ],
+      "rotY": 1.79452,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        124,
+        0,
+        -24
+      ],
+      "rotY": 3.16452,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        122.0,
+        0,
+        37.5
+      ],
+      "rotY": 4.53452,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -135.45,
+        0,
+        51.45
+      ],
+      "rotY": 0.99133,
+      "scale": 0.96
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        -118,
+        0,
+        68
+      ],
+      "rotY": 2.36133,
+      "scale": 1.04
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        116.5,
+        0,
+        22.5
+      ],
+      "rotY": 3.73133,
+      "scale": 1.12
+    },
+    {
+      "assetId": "red-plum-tree",
+      "pos": [
+        146,
+        0,
+        -22
+      ],
+      "rotY": 5.10133,
+      "scale": 0.96
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        30
+      ],
+      "rotY": 0,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -98,
+        0,
+        30
+      ],
+      "rotY": 2.1,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -110,
+        0,
+        30
+      ],
+      "rotY": 4.2,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        47
+      ],
+      "rotY": 2.11681,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -98,
+        0,
+        47
+      ],
+      "rotY": 4.21681,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -110,
+        0,
+        47
+      ],
+      "rotY": 0.03363,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -122,
+        0,
+        51
+      ],
+      "rotY": 2.13363,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -88,
+        0,
+        18
+      ],
+      "rotY": 4.23363,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -102,
+        0,
+        18
+      ],
+      "rotY": 0.05044,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -110.5,
+        0,
+        16
+      ],
+      "rotY": 2.15044,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -138.87,
+        0,
+        7.07
+      ],
+      "rotY": 4.25044,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -92,
+        0,
+        60
+      ],
+      "rotY": 0.06726,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -108,
+        0,
+        62
+      ],
+      "rotY": 2.16726,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -116.5,
+        0,
+        64
+      ],
+      "rotY": 4.26726,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -139.93,
+        0,
+        70.99
+      ],
+      "rotY": 0.08407,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -88,
+        0,
+        24
+      ],
+      "rotY": 2.18407,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -94,
+        0,
+        54
+      ],
+      "rotY": 4.30089,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -112,
+        0,
+        56
+      ],
+      "rotY": 0.1177,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -130.87,
+        0,
+        51.07
+      ],
+      "rotY": 2.2177,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -90,
+        0,
+        68
+      ],
+      "rotY": 0.13452,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -106,
+        0,
+        72
+      ],
+      "rotY": 2.23452,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -122,
+        0,
+        74
+      ],
+      "rotY": 4.33452,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -138,
+        0,
+        76
+      ],
+      "rotY": 0.15133,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -154,
+        0,
+        74
+      ],
+      "rotY": 2.25133,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -170,
+        0,
+        76
+      ],
+      "rotY": 4.35133,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -182.18,
+        0,
+        75.82
+      ],
+      "rotY": 0.16815,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -88,
+        0,
+        8
+      ],
+      "rotY": 2.26815,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -106,
+        0,
+        8
+      ],
+      "rotY": 4.36815,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -125.27,
+        0,
+        6.73
+      ],
+      "rotY": 0.18496,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -143.27,
+        0,
+        6.73
+      ],
+      "rotY": 2.28496,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -94,
+        0,
+        -8
+      ],
+      "rotY": 4.38496,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -112,
+        0,
+        -8
+      ],
+      "rotY": 0.20178,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -130,
+        0,
+        -8
+      ],
+      "rotY": 2.30178,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -148,
+        0,
+        -8
+      ],
+      "rotY": 4.40178,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -94,
+        0,
+        -24
+      ],
+      "rotY": 0.21859,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -112,
+        0,
+        -24
+      ],
+      "rotY": 2.31859,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -130,
+        0,
+        -24
+      ],
+      "rotY": 4.41859,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -148,
+        0,
+        -24
+      ],
+      "rotY": 0.23541,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        2
+      ],
+      "rotY": 2.33541,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        -14
+      ],
+      "rotY": 4.43541,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        -30
+      ],
+      "rotY": 0.25222,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        -48
+      ],
+      "rotY": 2.35222,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        -66
+      ],
+      "rotY": 4.45222,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -68,
+        0,
+        -68
+      ],
+      "rotY": 0.26904,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -54,
+        0,
+        -68
+      ],
+      "rotY": 2.36904,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -42,
+        0,
+        -84
+      ],
+      "rotY": 4.46904,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -18,
+        0,
+        -90
+      ],
+      "rotY": 0.28585,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        4,
+        0,
+        -90
+      ],
+      "rotY": 2.38585,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        30,
+        0,
+        -84
+      ],
+      "rotY": 4.48585,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        46,
+        0,
+        -76
+      ],
+      "rotY": 0.30266,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        58,
+        0,
+        -66
+      ],
+      "rotY": 2.40266,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        78,
+        0,
+        -68
+      ],
+      "rotY": 4.50266,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -82,
+        0,
+        -82
+      ],
+      "rotY": 0.31948,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -64,
+        0,
+        -86
+      ],
+      "rotY": 2.41948,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -50,
+        0,
+        -96
+      ],
+      "rotY": 4.51948,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -32,
+        0,
+        -96
+      ],
+      "rotY": 0.33629,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -10,
+        0,
+        -98
+      ],
+      "rotY": 2.43629,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        14,
+        0,
+        -96
+      ],
+      "rotY": 4.53629,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        36,
+        0,
+        -96
+      ],
+      "rotY": 0.35311,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        53.93,
+        0,
+        -83.01
+      ],
+      "rotY": 2.45311,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -56,
+        0,
+        67.5
+      ],
+      "rotY": 0.38674,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -58,
+        0,
+        74
+      ],
+      "rotY": 2.48674,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -57.66,
+        0,
+        87.31
+      ],
+      "rotY": 4.58674,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -56,
+        0,
+        102
+      ],
+      "rotY": 0.40355,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -66.2,
+        0,
+        96
+      ],
+      "rotY": 2.50355,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -84,
+        0,
+        82
+      ],
+      "rotY": 4.60355,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -98,
+        0,
+        82
+      ],
+      "rotY": 0.42037,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -114,
+        0,
+        82
+      ],
+      "rotY": 2.52037,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -130,
+        0,
+        84
+      ],
+      "rotY": 4.62037,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -148,
+        0,
+        86
+      ],
+      "rotY": 0.43718,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -164,
+        0,
+        88
+      ],
+      "rotY": 2.53718,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -50.73,
+        0,
+        67.27
+      ],
+      "rotY": 0.454,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -46,
+        0,
+        76
+      ],
+      "rotY": 2.554,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -45.66,
+        0,
+        87.31
+      ],
+      "rotY": 4.654,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -42,
+        0,
+        100
+      ],
+      "rotY": 0.47081,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -16,
+        0,
+        74
+      ],
+      "rotY": 4.67081,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -17.66,
+        0,
+        87.31
+      ],
+      "rotY": 0.48763,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -16,
+        0,
+        100
+      ],
+      "rotY": 2.58763,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -66.2,
+        0,
+        66
+      ],
+      "rotY": 4.73807,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -66.2,
+        0,
+        82
+      ],
+      "rotY": 0.55488,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -84,
+        0,
+        92
+      ],
+      "rotY": 2.65488,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -100,
+        0,
+        94
+      ],
+      "rotY": 4.75488,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -116,
+        0,
+        94
+      ],
+      "rotY": 0.5717,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -132,
+        0,
+        94
+      ],
+      "rotY": 2.6717,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -148,
+        0,
+        96
+      ],
+      "rotY": 4.7717,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -166,
+        0,
+        98
+      ],
+      "rotY": 0.58851,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -148,
+        0,
+        108
+      ],
+      "rotY": 2.68851,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -128,
+        0,
+        106
+      ],
+      "rotY": 4.78851,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -108,
+        0,
+        104
+      ],
+      "rotY": 0.60533,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -88,
+        0,
+        104
+      ],
+      "rotY": 2.70533,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -52,
+        0,
+        108
+      ],
+      "rotY": 4.80533,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -34,
+        0,
+        108
+      ],
+      "rotY": 0.62214,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -148,
+        0,
+        130
+      ],
+      "rotY": 0.65577,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -120,
+        0,
+        130
+      ],
+      "rotY": 2.75577,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -86,
+        0,
+        128
+      ],
+      "rotY": 4.85577,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -48,
+        0,
+        130
+      ],
+      "rotY": 0.67259,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -186,
+        0,
+        112
+      ],
+      "rotY": 2.77259,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -168,
+        0,
+        110
+      ],
+      "rotY": 4.87259,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -194.73,
+        0,
+        129.27
+      ],
+      "rotY": 0.6894,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -174,
+        0,
+        132
+      ],
+      "rotY": 2.7894,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        114,
+        0,
+        -24
+      ],
+      "rotY": 4.8894,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        126,
+        0,
+        -34
+      ],
+      "rotY": 0.70622,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        144,
+        0,
+        -30
+      ],
+      "rotY": 2.80622,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        118,
+        0,
+        8
+      ],
+      "rotY": 4.90622,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        142.0,
+        0,
+        56.5
+      ],
+      "rotY": 2.82303,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        118,
+        0,
+        -18.5
+      ],
+      "rotY": 4.92303,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        116,
+        0,
+        -38
+      ],
+      "rotY": 0.73985,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        134,
+        0,
+        -44
+      ],
+      "rotY": 2.83985,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        154,
+        0,
+        -40
+      ],
+      "rotY": 4.93985,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        174,
+        0,
+        -38
+      ],
+      "rotY": 0.75666,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        130.5,
+        0,
+        47.0
+      ],
+      "rotY": 4.95666,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        144,
+        0,
+        54
+      ],
+      "rotY": 0.77348,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        152,
+        0,
+        72
+      ],
+      "rotY": 2.87348,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        164,
+        0,
+        66
+      ],
+      "rotY": 4.97348,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        182,
+        0,
+        62
+      ],
+      "rotY": 0.79029,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        196,
+        0,
+        52
+      ],
+      "rotY": 2.89029,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -176,
+        0,
+        102
+      ],
+      "rotY": 4.99029,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -190,
+        0,
+        84
+      ],
+      "rotY": 0.80711,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -182,
+        0,
+        8
+      ],
+      "rotY": 0.82392,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -162,
+        0,
+        2
+      ],
+      "rotY": 2.92392,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -142,
+        0,
+        2
+      ],
+      "rotY": 5.02392,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -76.07,
+        0,
+        131.01
+      ],
+      "rotY": 0.84073,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -52.2,
+        0,
+        140
+      ],
+      "rotY": 2.94073,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -44,
+        0,
+        160
+      ],
+      "rotY": 5.04073,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -72.93,
+        0,
+        154.87
+      ],
+      "rotY": 0.85755,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -50.5,
+        0,
+        168
+      ],
+      "rotY": 2.95755,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        -36,
+        0,
+        174
+      ],
+      "rotY": 5.05755,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        30,
+        0,
+        142
+      ],
+      "rotY": 0.87436,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        32,
+        0,
+        162
+      ],
+      "rotY": 2.97436,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        52,
+        0,
+        146
+      ],
+      "rotY": 5.07436,
+      "scale": 1.16
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        54,
+        0,
+        168
+      ],
+      "rotY": 0.89118,
+      "scale": 0.94
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        152,
+        0,
+        138
+      ],
+      "rotY": 2.99118,
+      "scale": 1.05
+    },
+    {
+      "assetId": "white-trunk-tree",
+      "pos": [
+        158.34,
+        0,
+        156.69
+      ],
+      "rotY": 5.09118,
+      "scale": 1.16
+    },
+    {
+      "assetId": "jsu-sanshan",
+      "pos": [
+        473.54,
+        0,
+        215.69
+      ],
+      "rotY": 0.2033,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        -30.0,
+        0,
+        31.5
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        30.0,
+        0,
+        31.5
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        7.8,
+        0,
+        64.0
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        33.0,
+        0,
+        64.0
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        8.4,
+        0,
+        92.0
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        32.4,
+        0,
+        92.0
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        8.8,
+        0,
+        114.0
+      ],
+      "rotY": 0,
+      "scale": 1
+    },
+    {
+      "assetId": "courtyard-lantern-lamp",
+      "pos": [
+        32.0,
+        0,
+        114.0
+      ],
+      "rotY": 0,
+      "scale": 1
+    }
+  ]
+}

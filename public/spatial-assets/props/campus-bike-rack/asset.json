@@ -1,0 +1,17 @@
+{
+  "id": "campus-bike-rack",
+  "name": "校园单车/电单车停放组",
+  "category": "props",
+  "version": "2.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 4.8,
+    "depth": 1.8,
+    "height": 1.15
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "不锈钢 U 形停车架 + 5 辆整齐停放的蓝/黄/白共享单车组。"
+}

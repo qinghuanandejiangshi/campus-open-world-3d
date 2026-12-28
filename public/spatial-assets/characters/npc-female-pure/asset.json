@@ -1,0 +1,17 @@
+{
+  "id": "npc-female-pure",
+  "name": "清纯女大 (奶白针织+浅蓝百褶裙)",
+  "category": "characters",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "heightMeters": 1.65,
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "none",
+  "blenderReady": true,
+  "animations": {
+    "idle": "../campus-student/animations/idle.glb",
+    "walk": "../campus-student/animations/walk.glb"
+  },
+  "description": "免费本地 Blender 基于 67 骨 Ready Player Me 骨架制作的清纯女大学生 NPC：长直披肩栗发、奶白针织开衫、浅蓝百褶裙、帆布托特包与小白鞋。"
+}

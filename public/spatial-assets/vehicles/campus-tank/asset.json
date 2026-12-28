@@ -1,0 +1,17 @@
+{
+  "id": "campus-tank",
+  "name": "重装主战坦克",
+  "category": "vehicles",
+  "version": "1.0.0",
+  "model": "model.glb",
+  "dimensions": {
+    "width": 2.8,
+    "depth": 6.42,
+    "height": 2.1
+  },
+  "origin": "bottom-center",
+  "facingAxis": "+Z",
+  "collider": "box",
+  "blenderReady": true,
+  "description": "林地迷彩重装主战坦克，支持履带原地转向、炮塔随镜头旋转与 120mm 高爆主炮射击。"
+}

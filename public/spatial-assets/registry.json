@@ -1,0 +1,272 @@
+{
+  "version": "2.0.0",
+  "description": "青春校园 3D 校园模块化空间资产注册总表 — 替换任意资产目录下的 model.glb 即可零代码热替换场景资产（原生支持 Blender 导入导出）",
+  "defaultCharacter": "campus-student",
+  "defaultZone": "library-enclave",
+  "assets": [
+    {
+      "id": "campus-student",
+      "name": "现代大学生角色 (Casual Student)",
+      "category": "characters",
+      "manifestUrl": "/spatial-assets/characters/campus-student/asset.json"
+    },
+    {
+      "id": "npc-female-pure",
+      "name": "清纯女大 (奶白针织+浅蓝百褶裙)",
+      "category": "characters",
+      "manifestUrl": "/spatial-assets/characters/npc-female-pure/asset.json"
+    },
+    {
+      "id": "npc-female-sporty",
+      "name": "活力马尾女大 (薄荷卫衣+牛仔裤)",
+      "category": "characters",
+      "manifestUrl": "/spatial-assets/characters/npc-female-sporty/asset.json"
+    },
+    {
+      "id": "npc-male-casual",
+      "name": "阳光休闲男大 (棒球夹克+卡其裤)",
+      "category": "characters",
+      "manifestUrl": "/spatial-assets/characters/npc-male-casual/asset.json"
+    },
+    {
+      "id": "npc-professor",
+      "name": "温润大学老师/馆员 (炭灰西装+金丝眼镜)",
+      "category": "characters",
+      "manifestUrl": "/spatial-assets/characters/npc-professor/asset.json"
+    },
+    {
+      "id": "jsu-library",
+      "name": "青春校园图书馆 (本部新馆)",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/jsu-library/asset.json"
+    },
+    {
+      "id": "jsu-library-interior",
+      "name": "青春校园图书馆室内精装 (1F挑空中庭+2F阅览环廊)",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/jsu-library-interior/asset.json"
+    },
+    {
+      "id": "courtyard-lantern-lamp",
+      "name": "图书馆广场双头方灯笼路灯",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/courtyard-lantern-lamp/asset.json"
+    },
+    {
+      "id": "campus-boundary-fence",
+      "name": "校园景观边界铁艺围栏 (6m标准段)",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-boundary-fence/asset.json"
+    },
+    {
+      "id": "lakeside-boardwalk",
+      "name": "南侧湖岸块石驳岸与亲水木栈道",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/lakeside-boardwalk/asset.json"
+    },
+    {
+      "id": "i-love-jsu-sign",
+      "name": "北草坪 I ♥ JSU 立体打卡雕塑",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/i-love-jsu-sign/asset.json"
+    },
+    {
+      "id": "red-plum-tree",
+      "name": "盛开红梅树 (梅园/东南坡)",
+      "category": "vegetation",
+      "manifestUrl": "/spatial-assets/vegetation/red-plum-tree/asset.json"
+    },
+    {
+      "id": "weeping-willow",
+      "name": "湖岸垂柳",
+      "category": "vegetation",
+      "manifestUrl": "/spatial-assets/vegetation/weeping-willow/asset.json"
+    },
+    {
+      "id": "white-trunk-tree",
+      "name": "树干涂白校园香樟乔木",
+      "category": "vegetation",
+      "manifestUrl": "/spatial-assets/vegetation/white-trunk-tree/asset.json"
+    },
+    {
+      "id": "trimmed-hedge",
+      "name": "西南广场黄绿双色修剪绿篱带",
+      "category": "vegetation",
+      "manifestUrl": "/spatial-assets/vegetation/trimmed-hedge/asset.json"
+    },
+    {
+      "id": "modular-seating",
+      "name": "现代石木组合广场座椅",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/modular-seating/asset.json"
+    },
+    {
+      "id": "wooden-bench",
+      "name": "湖岸木质休闲长椅",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/wooden-bench/asset.json"
+    },
+    {
+      "id": "granite-planter",
+      "name": "现代景观花岗岩花箱",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/granite-planter/asset.json"
+    },
+    {
+      "id": "campus-bus-stop",
+      "name": "青春校园校车 · 图书馆站亭",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-bus-stop/asset.json"
+    },
+    {
+      "id": "campus-bike-rack",
+      "name": "校园单车/电单车停放组",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-bike-rack/asset.json"
+    },
+    {
+      "id": "campus-trash-bin",
+      "name": "现代双分类垃圾桶",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-trash-bin/asset.json"
+    },
+    {
+      "id": "campus-shuttle-bus",
+      "name": "青春校园校内电动公交巴士",
+      "category": "vehicles",
+      "manifestUrl": "/spatial-assets/vehicles/campus-shuttle-bus/asset.json"
+    },
+    {
+      "id": "campus-sedan",
+      "name": "现代珍珠白四门轿车",
+      "category": "vehicles",
+      "manifestUrl": "/spatial-assets/vehicles/campus-sedan/asset.json"
+    },
+    {
+      "id": "campus-suv",
+      "name": "现代深海蓝校园 SUV",
+      "category": "vehicles",
+      "manifestUrl": "/spatial-assets/vehicles/campus-suv/asset.json"
+    },
+    {
+      "id": "campus-bicycle",
+      "name": "青春校园校园共享单车",
+      "category": "vehicles",
+      "manifestUrl": "/spatial-assets/vehicles/campus-bicycle/asset.json"
+    },
+    {
+      "id": "lakeside-pavilion",
+      "name": "湖畔新中式六角观景亭",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/lakeside-pavilion/asset.json"
+    },
+    {
+      "id": "campus-flagpole-plaza",
+      "name": "广场礼仪国旗台与三杆旗杆",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-flagpole-plaza/asset.json"
+    },
+    {
+      "id": "campus-wayfinding-sign",
+      "name": "青春校园现代校园导视牌",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-wayfinding-sign/asset.json"
+    },
+    {
+      "id": "campus-notice-board",
+      "name": "校园玻璃宣传橱窗",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-notice-board/asset.json"
+    },
+    {
+      "id": "lake-lotus-cluster",
+      "name": "湖面荷叶莲花与芦苇群落",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/lake-lotus-cluster/asset.json"
+    },
+    {
+      "id": "jsu-art-college",
+      "name": "青春校园艺术学院 (西侧邻馆)",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/jsu-art-college/asset.json"
+    },
+    {
+      "id": "jsu-pharmacy-college",
+      "name": "青春校园药学院 (东侧邻馆)",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/jsu-pharmacy-college/asset.json"
+    },
+    {
+      "id": "jsu-sanshan",
+      "name": "青春校园三山楼 (双井东5西8+前后中通+1F示范教室)",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/jsu-sanshan/asset.json"
+    },
+    {
+      "id": "sanshan-desk-chair",
+      "name": "中国高校教室课桌椅（Sketchfab）",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/sanshan-desk-chair/asset.json"
+    },
+    {
+      "id": "campus-century-ding",
+      "name": "校园中轴青铜世纪鼎（含八角花岗岩基座与斜置铭文碑）",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-century-ding/asset.json"
+    },
+    {
+      "id": "campus-main-gatehouse-west",
+      "name": "南主校门西门楼（红褐砖塔楼+圆形天窗挑檐玻璃门卫室）",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/campus-main-gatehouse-west/asset.json"
+    },
+    {
+      "id": "campus-main-gatehouse-east",
+      "name": "南主校门东门楼（红褐砖塔楼+圆形天窗挑檐玻璃门卫室）",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/campus-main-gatehouse-east/asset.json"
+    },
+    {
+      "id": "campus-gate-boulder",
+      "name": "南主校门中轴花岗岩校名景石（博学求是）",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-gate-boulder/asset.json"
+    },
+    {
+      "id": "campus-gate-wingwall",
+      "name": "南主校门弧形石材砖柱景墙标准段",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-gate-wingwall/asset.json"
+    },
+    {
+      "id": "campus-avenue-lamp",
+      "name": "校园中轴大道白色纺锤分段柱灯",
+      "category": "props",
+      "manifestUrl": "/spatial-assets/props/campus-avenue-lamp/asset.json"
+    },
+    {
+      "id": "campus-medical-college",
+      "name": "中轴东侧医学院主楼（白挑檐格栅天窗+弧形白翼+红褐陶土立面）",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/campus-medical-college/asset.json"
+    },
+    {
+      "id": "campus-west-electrical",
+      "name": "中轴西侧电气信息工程学院主楼（白框深蓝幕墙+红砖首层柱廊+多翼教学组团）",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/campus-west-electrical/asset.json"
+    },
+    {
+      "id": "campus-west-computer",
+      "name": "中轴西侧计算机科学与通信工程学院主楼（白框深蓝幕墙+红砖首层柱廊+内庭回字院）",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/campus-west-computer/asset.json"
+    },
+    {
+      "id": "campus-mechanical-college",
+      "name": "机械工程学院主楼（弧形门厅+二层平台大台阶+白框方格窗合院）",
+      "category": "buildings",
+      "manifestUrl": "/spatial-assets/buildings/campus-mechanical-college/asset.json"
+    }
+  ]
+}
