@@ -3737,8 +3737,8 @@ export class CampusVehicleManager {
     const dist = Math.hypot(dx, dz);
     const rawTargetDist = Math.hypot(target.x - car.pos.x, target.z - car.pos.z);
 
-    if (rawTargetDist > 62 && this.patrolRedispCooldown <= 0) {
-      this.patrolRedispCooldown = 6.0;
+    if (rawTargetDist > 92 && this.patrolRedispCooldown <= 0) {
+      this.patrolRedispCooldown = 15.0;
       this.dispatchPatrolNear(target, true);
       return;
     }
@@ -3747,10 +3747,11 @@ export class CampusVehicleManager {
       this.audio.playSecuritySiren();
     }
 
-    const stopDist = targetInLib ? 5.5 : 3.6;
-    const bonus3 = this.wantedLevel >= 3 ? 2.5 : 0;
-    const chaseSpeed = dist > 18 ? 12.5 + this.wantedLevel * 1.6 + bonus3 : dist > stopDist + 1.6 ? 8.2 + bonus3 * 0.5 : 1.0;
-    car.speed = THREE.MathUtils.lerp(car.speed, dist > stopDist ? chaseSpeed : 0, Math.min(1, dt * 3.2));
+    // 合理下调巡逻车极速（最高 ~13.6 m/s ≈ 49 km/h），骑小电驴/开车均可爽快甩脱
+    const stopDist = targetInLib ? 5.5 : 3.8;
+    const bonus3 = this.wantedLevel >= 3 ? 1.2 : 0;
+    const chaseSpeed = dist > 18 ? 9.4 + this.wantedLevel * 1.0 + bonus3 : dist > stopDist + 1.6 ? 6.4 + bonus3 * 0.5 : 0.9;
+    car.speed = THREE.MathUtils.lerp(car.speed, dist > stopDist ? chaseSpeed : 0, Math.min(1, dt * 2.6));
 
     if (dist > stopDist) {
       if (this.patrolAvoidTimer > 0) {
@@ -3794,9 +3795,9 @@ export class CampusVehicleManager {
         car.yaw += this.patrolSteerBias * 1.85 * dt;
         car.speed *= 0.68;
 
-        // 连续受阻 ≥ 2.4s（如隔着图书馆或河道），立即从目标同侧最近道路节点包抄！
-        if (this.patrolStuckTimer >= 2.4 && this.patrolRedispCooldown <= 0) {
-          this.patrolRedispCooldown = 5.0;
+        // 连续受阻 ≥ 4.0s 时再低频包抄，避免高频瞬移贴脸
+        if (this.patrolStuckTimer >= 4.0 && this.patrolRedispCooldown <= 0) {
+          this.patrolRedispCooldown = 11.0;
           this.patrolStuckTimer = 0;
           this.dispatchPatrolNear(target, true);
           return;

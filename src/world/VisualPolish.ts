@@ -9,7 +9,7 @@ export type QualityTier = 'low' | 'medium' | 'high' | 'ultra';
 /**
  * 统一静态资产版本参数（穿透 Nginx 30 天强缓存，确保每次发版玩家立刻加载最新 json / glb）
  */
-export const ASSET_BUILD_VER = '20261220v69';
+export const ASSET_BUILD_VER = '20261220v70';
 
 /** Phase 2 后台流式延后加载的非首屏室内/远景大型资产（大幅削减首屏阻塞下载 ~3.9MB，手机端秒进图！） */
 export const DEFERRED_STAGE_ASSET_IDS = new Set([

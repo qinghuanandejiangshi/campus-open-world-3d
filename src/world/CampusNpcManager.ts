@@ -293,7 +293,7 @@ const NPC_SPECS: NpcPlacementSpec[] = [
     waypoints: [{ x: -24, z: -58 }, { x: 24, z: -58 }], isSecurity: true,
   },
 
-  // ---- 社会公安特警突击队（3 位，仅在触发 ★★★ 三星红色通缉时激活，写实战术装备持枪实弹围捕！）----
+  // ---- 社会公安特警突击队（2 位：仅在触发 ★★★ 三星红色通缉时激活，平衡集火密度避免瞬间融化玩家！）----
   {
     id: 'police_swat_1', name: '市局特警 1 号', assetId: 'npc-police-swat', heightMeters: 1.83, speed: 1.65, pauseSec: 2.0,
     waypoints: [{ x: 0, z: 48 }], isSecurity: true, isPolice: true,
@@ -301,10 +301,6 @@ const NPC_SPECS: NpcPlacementSpec[] = [
   {
     id: 'police_swat_2', name: '市局特警 2 号', assetId: 'npc-police-swat', heightMeters: 1.82, speed: 1.65, pauseSec: 2.0,
     waypoints: [{ x: -16, z: 48 }], isSecurity: true, isPolice: true,
-  },
-  {
-    id: 'police_swat_3', name: '市局特警 3 号', assetId: 'npc-police-swat', heightMeters: 1.82, speed: 1.65, pauseSec: 2.0,
-    waypoints: [{ x: 16, z: 48 }], isSecurity: true, isPolice: true,
   },
 
   // ---- 新开放大地图师生生态（三山楼广场 2 位 / 医学院 1 位 / 电气院 1 位）----
@@ -413,6 +409,7 @@ export class CampusNpcManager {
   private treeTrunks: { x: number; z: number; r: number }[] = [];
   private latestVehicles: VehicleSnapshot[] = [];
   private secRedispCooldown = 0;
+  private lastEffWantedLevel = 0;
   private audio: CampusAudio | null = null;
   private physics: PhysicsWorld | null = null;
   private smokeBlocker: ((a: THREE.Vector3, b: THREE.Vector3) => boolean) | null = null;
@@ -768,7 +765,8 @@ export class CampusNpcManager {
       }
 
       if (spec.isPolice) root.visible = false;
-      const maxHp = spec.isPolice ? 180 : spec.isSecurity ? 140 : 100;
+      // 合理削弱保卫处与特警血量：让玩家用拳脚/雨伞/水枪也能正面周旋并放倒反杀
+      const maxHp = spec.isPolice ? 115 : spec.isSecurity ? 95 : 100;
       let umbrella: THREE.Group | undefined;
       if (!spec.isIndoor && !spec.isSecurity) {
         const uColors = [0x38bdf8, 0xf472b6, 0x34d399, 0x1e3a8a, 0xfef3c7];
@@ -1521,6 +1519,7 @@ export class CampusNpcManager {
     const fz = forwardZ / flen;
     let hits = 0;
     for (const npc of this.npcs) {
+      if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
       if (Math.abs(npc.pos.y - playerPos.y) > 2.1) continue;
       const dx = npc.pos.x - playerPos.x;
@@ -1545,7 +1544,7 @@ export class CampusNpcManager {
       const nz = dz / dist;
 
       if (npc.hp <= 0) {
-        this.triggerKnockdown(npc, nx, nz, isFinisher ? 8.2 : 7.2, '头好晕…快叫校医…', 6.5);
+        this.triggerKnockdown(npc, nx, nz, isFinisher ? 8.2 : 7.2, '头好晕…快叫校医…', npc.spec.isSecurity ? 9.5 : 6.5);
       } else if (isFinisher || damage >= 34) {
         this.triggerKnockdown(npc, nx, nz, isFinisher ? 6.4 : 5.4, `啊！别拿${weaponLabel}打人！`, 3.0);
       } else {
@@ -1589,6 +1588,7 @@ export class CampusNpcManager {
     const radius = 0.58;
 
     for (const npc of this.npcs) {
+      if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
       const ox = origin.x - npc.pos.x;
       const oz = origin.z - npc.pos.z;
@@ -1677,6 +1677,7 @@ export class CampusNpcManager {
   ): number {
     let hits = 0;
     for (const npc of this.npcs) {
+      if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
       const dx = npc.pos.x - center.x;
       const dy = npc.pos.y - center.y;
@@ -1704,7 +1705,7 @@ export class CampusNpcManager {
         pz,
         9.2,
         `啊！！哪里飞来的${weaponLabel}！！`,
-        npc.hp <= 0 ? 7.5 : 4.5
+        npc.hp <= 0 ? (npc.spec.isSecurity ? 10.0 : 7.5) : 4.5
       );
       hits++;
     }
@@ -1744,7 +1745,7 @@ export class CampusNpcManager {
       p.hp = p.maxHp;
       p.state = 'patrol';
       p.chaseStuckTimer = 0;
-      p.attackCooldown = 1.0 + idx * 0.35;
+      p.attackCooldown = 1.7 + idx * 0.55;
       this.resetNpcUpright(p);
       this.updateNpcHpBar(p);
 
@@ -1772,7 +1773,7 @@ export class CampusNpcManager {
         p.pos.set(wx, wy, wz);
       } else {
         let placed = false;
-        for (const radius of [18, 25, 13]) {
+        for (const radius of [22, 28, 17]) {
           for (let k = 0; k < 10; k++) {
             const ang = (idx * 2.1) + (k / 10) * Math.PI * 2;
             const sx = targetPos.x + Math.sin(ang) * radius;
@@ -1970,6 +1971,8 @@ export class CampusNpcManager {
     let minD = Infinity;
     for (const n of this.npcs) {
       if (!n.spec.isSecurity) continue;
+      // 1~2 星未激活的休眠特警绝不参与距离判定（修复此前隐形特警在广场莫名拦捕/打断消星的问题！）
+      if (n.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (n.state === 'knocked_down' || n.state === 'getting_up') continue;
       const d = Math.hypot(n.pos.x - pos.x, n.pos.z - pos.z, (n.pos.y - pos.y) * 1.6);
       if (d < minD) minD = d;
@@ -1981,6 +1984,7 @@ export class CampusNpcManager {
     let best: NpcRuntime | null = null;
     let bestD = 3.8;
     for (const npc of this.npcs) {
+      if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
       if (Math.abs(npc.pos.y - playerPos.y) > 2.0) continue;
       const d = Math.hypot(npc.pos.x - playerPos.x, npc.pos.z - playerPos.z);
@@ -1996,6 +2000,7 @@ export class CampusNpcManager {
     let best: NpcRuntime | null = null;
     let bestD = 3.8;
     for (const npc of this.npcs) {
+      if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
       if (Math.abs(npc.pos.y - playerPos.y) > 2.0) continue;
       const d = Math.hypot(npc.pos.x - playerPos.x, npc.pos.z - playerPos.z);
@@ -2063,6 +2068,7 @@ export class CampusNpcManager {
     // 1. 鸣笛惊吓躲避
     for (const horn of hornEvents) {
       for (const npc of this.npcs) {
+        if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
         if (npc.spec.isIndoor || npc.spec.isSeated || npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
         const dx = npc.pos.x - horn.x;
         const dz = npc.pos.z - horn.z;
@@ -2091,6 +2097,7 @@ export class CampusNpcManager {
       const limZ = halfL + 0.36;
 
       for (const npc of this.npcs) {
+        if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
         if (!v.isPlayerDriven && npc.spec.isIndoor) continue;
         if (npc.spec.isSeated && absSpeed <= 1.5) continue;
         if (Math.abs(npc.pos.y - v.y) > 2.4) continue;
@@ -2316,6 +2323,7 @@ export class CampusNpcManager {
     let target: NpcRuntime | null = null;
     let bestD = 2.65;
     for (const npc of this.npcs) {
+      if (npc.spec.isPolice && this.lastEffWantedLevel < 3) continue;
       if (npc.state === 'knocked_down' || npc.state === 'getting_up') continue;
       if (npc.kissCooldown > 0) continue;
       if (Math.abs(npc.pos.y - playerPos.y) > 1.8) continue;
@@ -2439,13 +2447,14 @@ export class CampusNpcManager {
   ): void {
     const safeDt = Math.min(dt, 0.06);
     const effWantedLevel = wantedLevel > 0 ? wantedLevel : (remoteWantedTarget?.wantedLevel ?? 0);
+    this.lastEffWantedLevel = effWantedLevel;
     const effSecurityTarget = wantedLevel > 0 ? chaseTarget : (remoteWantedTarget?.pos ?? null);
     if (this.secRedispCooldown > 0) this.secRedispCooldown -= safeDt;
+    // 大幅降低保安远距瞬移刷脸频次（92m / 15s），且不再无限满血瞬移特警，让玩家甩开后可真正脱逃！
     if (effWantedLevel > 0 && effSecurityTarget && this.secRedispCooldown <= 0) {
-      if (this.getNearestSecurityDist(effSecurityTarget) > 68) {
-        this.secRedispCooldown = 6.0;
+      if (this.getNearestSecurityDist(effSecurityTarget) > 92) {
+        this.secRedispCooldown = 15.0;
         this.dispatchSecurityNear(effSecurityTarget);
-        if (effWantedLevel >= 3) this.dispatchPoliceNear(effSecurityTarget);
       }
     }
 
@@ -3130,18 +3139,19 @@ export class CampusNpcManager {
               : '抗拒执勤？保卫处采取强制措施！';
           this.showBubble(npc, shoutLine, 2.6);
         }
-        const chaseSpd = npc.spec.isPolice ? 7.6 : 6.4 + effWantedLevel * 0.65;
+        // 削弱保卫处与特警追击移速（玩家冲刺 8.4 m/s 可从容拉开身位进掩体或脱逃）
+        const chaseSpd = npc.spec.isPolice ? 5.9 : 4.9 + effWantedLevel * 0.40;
         const holdForGun =
           npc.spec.isPolice &&
           effWantedLevel >= 3 &&
-          directDist >= 6.0 &&
-          directDist <= 26.0 &&
+          directDist >= 6.5 &&
+          directDist <= 21.0 &&
           Math.abs(effSecurityTarget.y - npc.pos.y) < 3.6;
 
         let chaseFaceAng = Math.atan2(cdx, cdz);
         if (!holdForGun && (directDist > 1.35 || Math.abs(effSecurityTarget.y - npc.pos.y) > 2.0)) {
           this.switchAnim(npc, 'walk');
-          if (npc.walkAction) npc.walkAction.timeScale = 2.05;
+          if (npc.walkAction) npc.walkAction.timeScale = 1.65;
           const prevNavDist = cdist;
           const step = Math.min(Math.max(0.2, cdist), chaseSpd * safeDt);
           const res = this.stepNpcWithDetour(npc, navX, navZ, step, safeDt, false);
@@ -3163,11 +3173,11 @@ export class CampusNpcManager {
             npc.pos.y = THREE.MathUtils.lerp(npc.pos.y, targetY, Math.min(1, safeDt * 14));
           }
 
-          // 跨楼层卡住或被外墙死锁时，立即触发同层就近支援
+          // 跨楼层卡住或被外墙死锁时，适度触发同层就近支援（拉长冷却至 8.5s 防高频贴脸）
           const floorMismatch = Math.abs(effSecurityTarget.y - npc.pos.y) > 2.6 && directDist < 26;
-          const stuckLimit = (targetOnLib && !guardOnLib) || (targetInSanshan && !guardInSanshan) ? 1.8 : 2.2;
-          if ((npc.chaseStuckTimer >= stuckLimit || (floorMismatch && npc.chaseStuckTimer >= 1.2)) && this.secRedispCooldown <= 0) {
-            this.secRedispCooldown = 4.5;
+          const stuckLimit = (targetOnLib && !guardOnLib) || (targetInSanshan && !guardInSanshan) ? 2.4 : 3.0;
+          if ((npc.chaseStuckTimer >= stuckLimit || (floorMismatch && npc.chaseStuckTimer >= 1.8)) && this.secRedispCooldown <= 0) {
+            this.secRedispCooldown = 8.5;
             npc.chaseStuckTimer = 0;
             this.dispatchSecurityNear(effSecurityTarget, true);
           }
@@ -3178,8 +3188,8 @@ export class CampusNpcManager {
         const diff = wrapAngle(chaseFaceAng - npc.yaw);
         npc.yaw += diff * Math.min(1, safeDt * 10);
 
-        // 1星：纯抓捕不殴打；2星：保卫处直接警棍殴打；3星：公安特警中远距离开枪击毙（带防穿墙视线判定）
-        if (npc.spec.isPolice && effWantedLevel >= 3 && directDist <= 27.0 && Math.abs(effSecurityTarget.y - npc.pos.y) < 4.5) {
+        // 1星：纯抓捕不殴打；2星：保卫处警棍拦击（8伤 / 1.75s）；3星：特警中距离点射（10伤 / 1.55~2.05s，带距离衰减命中率，蛇皮走位可闪避！）
+        if (npc.spec.isPolice && effWantedLevel >= 3 && directDist <= 22.0 && Math.abs(effSecurityTarget.y - npc.pos.y) < 4.5) {
           if (npc.attackCooldown <= 0) {
             const muzzle = new THREE.Vector3(npc.pos.x, npc.pos.y + 1.35, npc.pos.z);
             const aim = new THREE.Vector3(effSecurityTarget.x, effSecurityTarget.y + 1.15, effSecurityTarget.z);
@@ -3190,31 +3200,33 @@ export class CampusNpcManager {
               const wallHit = this.physics ? this.physics.raycastObstacle(muzzle, toTarget, shotDist - 0.55) : null;
               const smokeBlocked = this.smokeBlocker ? this.smokeBlocker(muzzle, aim) : false;
               if (smokeBlocked) {
-                npc.attackCooldown = 0.65;
+                npc.attackCooldown = 0.95;
                 if (npc.shoutCooldown <= 0) {
                   npc.shoutCooldown = 3.2;
                   this.showBubble(npc, '烟雾遮挡视线！暂停开火！', 2.4);
                 }
               } else if (wallHit === null) {
-                npc.attackCooldown = 0.95 + Math.random() * 0.25;
+                npc.attackCooldown = 1.55 + Math.random() * 0.50;
                 npc.punchTimer = 0.22;
-                const spread = 0.35;
+                const hitChance = THREE.MathUtils.clamp(0.72 - shotDist * 0.015, 0.36, 0.68);
+                const didHit = Math.random() < hitChance;
+                const spread = didHit ? 0.32 : 1.45;
                 const impact = aim.clone().add(
-                  new THREE.Vector3((Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread)
+                  new THREE.Vector3((Math.random() - 0.5) * spread, (Math.random() - 0.5) * spread * 0.6, (Math.random() - 0.5) * spread)
                 );
                 this.spawnBulletTracer(muzzle, impact);
                 this.audio?.playGunshot(Math.max(0.25, 1 - shotDist / 60));
-                if (wantedLevel >= 3) {
-                  onPoliceShootPlayer?.(20);
+                if (wantedLevel >= 3 && didHit) {
+                  onPoliceShootPlayer?.(10);
                 }
               }
             }
           }
-        } else if (effWantedLevel >= 2 && directDist < 2.1 && Math.abs(effSecurityTarget.y - npc.pos.y) < 2.1 && npc.attackCooldown <= 0) {
-          npc.attackCooldown = 1.25;
+        } else if (effWantedLevel >= 2 && directDist < 1.95 && Math.abs(effSecurityTarget.y - npc.pos.y) < 2.0 && npc.attackCooldown <= 0) {
+          npc.attackCooldown = 1.75;
           npc.punchTimer = 0.35;
           if (wantedLevel >= 2) {
-            onSecurityHitPlayer?.(14);
+            onSecurityHitPlayer?.(8);
           }
         }
       } else {

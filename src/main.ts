@@ -773,8 +773,8 @@ async function bootstrap() {
     }
     if (remaining > 0) playerHp = Math.max(0, playerHp - remaining);
 
-    playerInvulnTimer = bypassInvuln ? 0.12 : 0.38;
-    hurtRegenDelay = 5.5;
+    playerInvulnTimer = bypassInvuln ? 0.12 : 0.45;
+    hurtRegenDelay = 4.5;
     hurtFlashTimer = 0.35;
     hud.triggerDamageVignette();
 
@@ -3587,7 +3587,7 @@ async function bootstrap() {
     if (hurtRegenDelay > 0) {
       hurtRegenDelay -= dt;
     } else if (playerHp > 0 && playerHp < playerMaxHp && !pendingDownedRespawn) {
-      playerHp = Math.min(playerMaxHp, playerHp + 4.0 * dt);
+      playerHp = Math.min(playerMaxHp, playerHp + 5.2 * dt);
     }
 
     const snapshots = vehicleManager.getSnapshots();

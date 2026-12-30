@@ -188,21 +188,21 @@ export class CampusGameplayManager {
     if (reason === 'rocket_blast') this.libraryIntrudeCooldown = Math.max(this.libraryIntrudeCooldown, 14.0);
 
     const pointMap: Record<string, number> = {
-      speeding: 14,
-      library_vehicle: 14,
-      witness_alert: 15,
-      hit_npc: 16,
-      pvp_fight: 18,
-      hit_security: 24,
-      rocket_blast: 38,
-      tank_cannon: 36,
+      speeding: 12,
+      library_vehicle: 12,
+      witness_alert: 13,
+      hit_npc: 13,
+      pvp_fight: 16,
+      hit_security: 18,
+      rocket_blast: 34,
+      tank_cannon: 32,
     };
-    const gain = amount >= 5 ? amount : (pointMap[reason] ?? 15) * Math.max(1, Math.min(2, amount));
+    const gain = amount >= 5 ? amount : (pointMap[reason] ?? 13) * Math.max(1, Math.min(2, amount));
     const prev = this.wantedLevel;
     this.wantedPoints = Math.min(120, this.wantedPoints + gain);
-    this.wantedLevel = this.wantedPoints >= 75 ? 3 : this.wantedPoints >= 30 ? 2 : this.wantedPoints >= 10 ? 1 : 0;
+    this.wantedLevel = this.wantedPoints >= 85 ? 3 : this.wantedPoints >= 35 ? 2 : this.wantedPoints >= 10 ? 1 : 0;
     this.wantedEscapeTimer = 0;
-    this.dispatchGraceTimer = this.wantedLevel >= 3 ? 20.0 : 15.0;
+    this.dispatchGraceTimer = this.wantedLevel >= 3 ? 11.5 : 8.5;
 
     if (this.wantedLevel >= 3) {
       this.wantedMessage = '🚨 红色通缉：公安特警持枪围捕！';
@@ -529,16 +529,16 @@ export class CampusGameplayManager {
       }
     }
 
-    // 2. 保卫处通缉追逐判定（巡逻车 + 现场保安双线拦截，15s 出警响应保护期内绝不自动消星）
+    // 2. 保卫处通缉追逐判定（合理放宽脱逃距离、读条与抓捕宽容度，让玩家跑得掉也反杀得了）
     if (this.wantedLevel > 0) {
       const patrolDist = patrolPos
         ? Math.hypot(playerPos.x - patrolPos.x, playerPos.z - patrolPos.z)
         : Infinity;
-      const isFarFromAll = patrolDist > 48 && nearestSecurityDist > 42;
+      const isFarFromAll = patrolDist > 38 && nearestSecurityDist > 34;
       if (this.dispatchGraceTimer <= 0 && isFarFromAll) {
         this.wantedEscapeTimer += safeDt;
         this.bustHoldTimer = 0;
-        const needEscapeSec = this.wantedLevel >= 3 ? 18.0 : 12.0;
+        const needEscapeSec = this.wantedLevel >= 3 ? 11.5 : 8.0;
         if (this.wantedEscapeTimer >= needEscapeSec) {
           const escapedStars = this.wantedLevel;
           this.clearWanted();
@@ -559,13 +559,13 @@ export class CampusGameplayManager {
           this.wantedEscapeTimer = 0;
           const caughtByCar =
             patrolPos !== null &&
-            Math.abs(playerPos.y - patrolPos.y) < 3.2 &&
-            patrolDist < 6.5 &&
-            playerSpeed < 4.2;
-          const caughtByGuard = nearestSecurityDist < (this.wantedLevel >= 3 ? 2.1 : 2.6);
+            Math.abs(playerPos.y - patrolPos.y) < 3.0 &&
+            patrolDist < 5.0 &&
+            playerSpeed < 3.2;
+          const caughtByGuard = nearestSecurityDist < (this.wantedLevel >= 3 ? 1.8 : 2.1);
           if (caughtByCar || caughtByGuard) {
             this.bustHoldTimer += safeDt;
-            if (this.bustHoldTimer >= 1.8) {
+            if (this.bustHoldTimer >= 2.8) {
               const caughtStars = Math.max(1, this.wantedLevel);
               this.clearWanted();
               this.score = Math.max(0, this.score - 50);
